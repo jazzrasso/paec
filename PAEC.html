@@ -1,0 +1,157 @@
+<!doctype html> 
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resultados encuesta PET - PAEC</title>
+  <style>
+    :root{--bg:#f6fbf8;--accent:#2f8f5a;--muted:#6b7a74;--card:#ffffff;--maxw:1100px}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:#163a2e}
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+    .brand{flex:1}
+    .brand h1{margin:0;font-size:26px;color:var(--accent)}
+    .hero{display:flex;gap:20px;margin-top:16px;align-items:center}
+    .hero img{width:220px;height:auto;border-radius:10px;box-shadow:0 6px 18px rgba(3,30,15,0.08)}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(3,30,15,0.05)}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px}
+    .section h2{margin-top:0;color:var(--accent)}
+    p{line-height:1.45;color:#234237}
+    ul{padding-left:1.1rem}
+
+    .chart{
+      background:linear-gradient(180deg,#ffffff, #fbfff9);
+      height:260px;border-radius:8px;
+      display:flex;align-items:center;justify-content:center;
+      color:var(--muted)
+    }
+
+    /* botón del link */
+    .btn-link{
+      display:block;
+      background:var(--accent);
+      color:white;
+      text-align:center;
+      padding:12px;
+      margin-top:15px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      box-shadow:0 4px 10px rgba(0,0,0,0.15);
+      transition:0.2s;
+    }
+    .btn-link:hover{
+      background:#247449;
+      transform:scale(1.03);
+    }
+
+    .footer{
+      margin-top:18px;text-align:center;color:var(--muted);font-size:14px
+    }
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero img{width:100%;max-width:400px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand card">
+        <h1>Resultados de la encuesta sobre consumo y desecho de envases PET</h1>
+        <p class="muted">Encuesta aplicada a 50 personas — PAEC Cultura Digital — Grupo 120 (Vespertino)</p>
+      </div>
+      <div>
+        <img src="imagen1.jpg" alt="Infografía PET" style="width:140px;height:auto;border-radius:10px"> 
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="section card">
+        <h2>1. Datos de la encuesta</h2>
+        <p>Se aplicó una encuesta a <strong>50 personas</strong> para conocer hábitos de consumo y desecho de envases PET. Las preguntas cubrieron:</p>
+
+        <ol>
+          <li>Número de integrantes por vivienda</li>
+          <li>Tipo de plástico consumido</li>
+          <li>Tipo de líquido contenido</li>
+          <li>Número de envases consumidos</li>
+          <li>Gasto quincenal relacionado</li>
+          <li>Volumen de botella más usado</li>
+        </ol>
+
+        <h2>Análisis e interpretación</h2>
+
+        <h3>a) Número de integrantes del hogar</h3>
+        <p>Los datos muestran gran variabilidad: hogares desde 1 hasta más de 8 integrantes. La mayoría se concentra entre <strong>3 y 5 integrantes</strong>, lo que explica un consumo moderado pero constante de envases PET.</p>
+
+        <h3>b) Tipo de plástico más utilizado</h3>
+        <p>40 de los encuestados usan plástico tipo <strong>1 (PET)</strong>, la mayor proporción. Esto indica posibilidad para impulsar campañas de separación y reciclaje.</p>
+
+        <h3>c) Tipo de líquido consumido</h3>
+        <p>El líquido más frecuente es <strong>agua embotellada</strong> (27 registros), seguido por refrescos y jugos. La hidratación cotidiana es el principal generador de residuos PET.</p>
+
+        <h3>d) Número de envases consumidos</h3>
+        <p>La mayoría consume entre <strong>5 y 10 envases por quincena</strong>. Algunos superan los 20, aumentando significativamente los residuos.</p>
+
+        <h3>e) Gasto quincenal</h3>
+        <p>El gasto quincenal promedio se encuentra entre <strong>$30 y $120</strong> por persona, dependiendo del tipo y cantidad de bebida. Esto revela un gasto constante que puede evitarse con alternativas como filtros de agua.</p>
+
+        <h3>f) Volumen de envases más usado</h3>
+        <p>El volumen más usado es <strong>600 ml</strong>, seguido por 1 litro — preferencia por presentaciones individuales que incrementan residuos por persona.</p>
+
+        <h2>Reflexión</h2>
+        <p>El PET es el tipo de plástico predominante; su consumo es frecuente, especialmente en agua embotellada. Existe desconocimiento sobre alternativas y los hábitos de compra favorecen envases individuales. A partir de esta muestra es posible inferir que la mayoría de los hogares generan un volumen considerable de envases PET.</p>
+
+        <h2>Conclusiones</h2>
+        <ul>
+          <li>El PET es el plástico más consumido: oportunidad para programas de recolección específicos.</li>
+          <li>Fomentar alternativas: filtros, garrafones y botellas reutilizables.</li>
+          <li>Promover presentaciones familiares para reducir residuos.</li>
+          <li>Implementar educación ambiental y puntos de acopio.</li>
+        </ul>
+      </section>
+
+      <aside class="card">
+        <h2>Gráfica y portada</h2>
+
+        <div class="chart">[Gráfica de frecuencias — reemplazar por imagen del Excel]</div>
+
+        <p style="font-size:14px;color:var(--muted);margin-top:12px">
+          Portada del informe y gráfica incluida en el archivo original.
+        </p>
+
+        <img src="imagen2.jpg" alt="Portada y gráfico" style="width:100%;margin-top:10px;border-radius:8px">
+
+        <!-- 📌 AQUÍ SE AGREGA EL LINK SOLICITADO -->
+        <a class="btn-link" 
+           href="https://alumnouaemex.sharepoint.com/:x:/r/sites/GRUPO120CULTURADIGITAL/Student%20Work/Working%20files/Julia%20Jazmin%20Rasso%20Corona/PAEC%20FASE%203/GRAFICAS.xlsx?d=wf97f10a460ec42a1a80f84404f230358&csf=1&web=1&e=tu34df" 
+           target="_blank">
+          📊 Abrir archivo de gráficas (Excel)
+        </a>
+
+        <h3 style="margin-top:12px">Recomendaciones rápidas</h3>
+        <ul>
+          <li>Separar PET limpio y seco y llevarlo a centros de acopio.</li>
+          <li>Usar botellas reutilizables y presentaciones familiares.</li>
+          <li>Promover campañas escolares y comunitarias.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <div class="footer card">
+      Documento preparado por: Equipo 8 — Bernal Valdes, Elihot Emiliano,
+      Rasso Corona, Julia Jazmin, Salazar Rodriguez, Naomi Monserrat,
+      Montiel Contreras, Hector Emilio, Carbajal Faustino, Judith
+    </div>
+
+  </div>
+</body>
+</html>
+
+
